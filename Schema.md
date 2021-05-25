@@ -37,7 +37,7 @@
 |created_at| datetime | not null|
 |updated_at| datetime | not null|
 
-##`comments`
+## `comments`
 
 | column name   | data type     |details        |
 | ------------- |:-------------:|--------------:|
@@ -48,7 +48,7 @@
 |updated_at| datetime| not null|
 
 
-##`likes`
+## `likes`
 
 | column name   | data type     |details        |
 | ------------- |:-------------:|--------------:|

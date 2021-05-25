@@ -19,7 +19,7 @@
 ## `videos`
 
 | column name   | data type     |details        |
-| ------------- |:-------------:|--------------:|
+| ------------- |:-------------:|:--------------|
 | id | int | not null, primary key|
 | title | string | not null |
 | description | string | not null |
@@ -30,7 +30,7 @@
 ## `views`
 
 | column name   | data type     |details        |
-| ------------- |:-------------:|--------------:|
+| ------------- |:-------------:|:--------------|
 |id| integer | not null, primary key|
 |viewer_id| integer | not null, indexed, foreign key(users)|
 |video_id| integer | not null, indexed, foreign key(videos)|
@@ -40,7 +40,7 @@
 ## `comments`
 
 | column name   | data type     |details        |
-| ------------- |:-------------:|--------------:|
+| ------------- |:-------------:|:--------------|
 |id| integer| not null, primary key|
 |commenter_id| integer| not null, foreign key(users), indexed|
 |video_id| integer| not null, foreign key(videos), indexed|
@@ -51,7 +51,7 @@
 ## `likes`
 
 | column name   | data type     |details        |
-| ------------- |:-------------:|--------------:|
+| ------------- |:-------------:|:--------------|
 |id| integer| not null, primary key|
 |liker_id| integer| not null, foreign key(users), indexed|
 |liked_id| integer| not null, foreign key(videos)|

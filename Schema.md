@@ -15,10 +15,10 @@
 * Index on username, unique: true
 * Index on email, unique: true
 * Index on session_token, unique: true
- * user has many videos
- * user has comments
- * user has liked videos
- * user has liked comments
+ * `user` has many `videos`
+ * `user` has `comments`
+ * `user` has liked `videos`
+ * `user` has liked `comments`
 
 ## `videos`
 

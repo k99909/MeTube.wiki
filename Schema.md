@@ -15,6 +15,10 @@
 * Index on username, unique: true
 * Index on email, unique: true
 * Index on session_token, unique: true
+> * user has many videos
+> * user has comments
+> * user has liked videos
+> * user has liked comments
 
 ## `videos`
 
@@ -26,6 +30,11 @@
 | uploader_id | integer | not null, foreign key, indexed|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+* `uploader_id` references `users`
+* `video` has many `comments`
+* `video` has many `likes`
+* `video` has many `views`
+
 
 ## `views`
 
@@ -46,6 +55,7 @@
 |video_id| integer| not null, foreign key(videos), indexed|
 |created_at| datetime| not null|
 |updated_at| datetime| not null|
+* `comment` has many `likes`
 
 
 ## `likes`

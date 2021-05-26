@@ -33,7 +33,7 @@
         }
     }
     ui: {
-        loading: true/false,
+        loading: true/false
     },
     errors: {
         session: ["Password is too short"],

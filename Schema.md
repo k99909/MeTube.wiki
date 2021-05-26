@@ -55,6 +55,7 @@
 |`video_id`| integer| not null, foreign key(videos), indexed|
 |`created_at`| datetime| not null|
 |`updated_at`| datetime| not null|
+|`body`| string | not null|
 * `comment` has many `likes`
 
 

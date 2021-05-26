@@ -18,7 +18,7 @@
                 uploaderId: 1,
                 thumbnail: "https://www.si.com/.image/t_share/MTcwMzExMzEwNTc0MTAxODM5/lebron-dunk.jpg",
                 videoURL: "https://youtu.be/HZPoyC31S-I",
-                published: "1 day ago",
+                uploaded: "1 day ago",
                 likesCount: 23,
                 commentIds: [1, 2, 3]
             },

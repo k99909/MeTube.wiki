@@ -1,3 +1,5 @@
+MeTube is a a YouTube clone. It is a platform where users can upload videos and watch/interact with videos through liking and commenting on other peoples' videos.
+
 ## 1. Hosting on Heroku
 
 ## 2. Production README (0.5 Days)

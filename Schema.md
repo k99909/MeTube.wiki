@@ -3,13 +3,10 @@
 | column name   | data type     |details        |
 | ------------- |:-------------:|:--------------|
 | `id`            | integer       | not null, primary key         |
-| `first_name`    | string        | not null, indexed        |
-| `last_name`     | string        | not null, indexed        |
 | `username`      | string | not null, indexed, unique |
 | `email` | string | not null, indexed, unique |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique|
-| `profile_picture_url` | string | |
 | `created_at` | datetime | not null| 
 | `updated_at` | datetime | not null|
 * Index on username, unique: true
@@ -35,16 +32,6 @@
 * `video` has many `likes`
 * `video` has many `views`
 
-
-## `views`
-
-| column name   | data type     |details        |
-| ------------- |:-------------:|:--------------|
-|`id`| integer | not null, primary key|
-|`viewer_id`| integer | not null, indexed, foreign key(users)|
-|`video_id`| integer | not null, indexed, foreign key(videos)|
-|`created_at`| datetime | not null|
-|`updated_at`| datetime | not null|
 
 ## `comments`
 

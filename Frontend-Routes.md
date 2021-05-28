@@ -14,8 +14,6 @@
   * `VideoShow`
   * `CommentIndex`
     * `CommentIndexItem`
-* `/videos/:videoId/:commentId/:edit`
-  *  `CommentForm`
 * `/videos/:videoId/edit`
   * `VideoForm`
 * `/search/:query`

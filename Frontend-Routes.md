@@ -20,4 +20,4 @@
   * `VideoForm`
 * `/search/:query`
   *  `SearchIndex`
-    *  `SearchIndexItem`
+     *  `SearchIndexItem`

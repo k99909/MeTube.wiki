@@ -4,8 +4,6 @@
         users: {
             1: {
                 id: 1,
-                firstName: "LeBranthony",
-                lastName: "JaDavis",
                 username: "lebranthonyJD23"
         },
         videos: {

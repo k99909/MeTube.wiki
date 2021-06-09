@@ -18,7 +18,7 @@ MeTube is a a YouTube clone. It is a platform where users can upload videos and 
 
 ## 5. Comments (2 Days)
 * Each video shows it's comments in the view page
-* Logged in users can create, edit, or delete comments on videos
+* Logged in users can create and delete comments on videos
 
 ## 6. Likes/Dislikes for Videos (2 days)
 * All users can see number of likes and dislikes on a video view page
